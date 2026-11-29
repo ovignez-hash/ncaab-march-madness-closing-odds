@@ -162,7 +162,7 @@ Sample: free to explore and evaluate.
 Full product: single commercial user. Use the data as you wish, including the models, predictions and products you sell.
 Redistribution and resale of the files, or of the raw data in another format, are not permitted.
 
-**Free access is limited to this public sample. Custom extracts are paid services.**
+**This public sample is free. If you're considering a purchase, a short tailored sample is also free on request: up to 30 matches, on the competitions, seasons and bookmakers of your choice, to check and validate the data. Larger or multi-season custom extracts are paid services.**
 
 A question before buying: contact@oliviersportsdata.com
 
