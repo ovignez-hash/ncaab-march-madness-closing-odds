@@ -162,9 +162,9 @@ Sample: free to explore and evaluate.
 Full product: single commercial user. Use the data as you wish, including the models, predictions and products you sell.
 Redistribution and resale of the files, or of the raw data in another format, are not permitted.
 
-**This public sample is free. If you are evaluating a purchase, I can also prepare a short tailored sample once we have agreed on the scope and the price: up to 25 matches, either from a list of your choice or picked at random by me within the scope described in your message. Larger or multi-season custom extracts are paid services.**
+**Custom samples are free for everyone: up to 25 games, from your own list or picked at random by me.** No strings attached: it is your request and your custom file, and the sample is simply what you asked me to build for you. Just curious? Save yourself the wait: the public sample on this page is free too, and ready to download. Larger or multi-season custom extracts are paid services.
 
-A question before buying: contact@oliviersportsdata.com
+A question or a custom sample: contact@oliviersportsdata.com
 
 ---
 
